@@ -21,7 +21,7 @@ const Projects = () => {
       accentColor: "group-hover:text-purple-700",
       buttonColor: "#9333ea",
       demoLink: "https://pranitaghatol.github.io/Admin_Dashboard/",
-      githubLink: "#",
+      githubLink: "https://github.com/pranitaghatol/Admin_Dashboard",
     },
     {
       title: "Travel Yari",
@@ -34,7 +34,7 @@ const Projects = () => {
       accentColor: "group-hover:text-pink-700",
       buttonColor: "#db2777",
       demoLink: "https://pranitaghatol.github.io/Travel_Yari/",
-      githubLink: "#",
+      githubLink: "https://github.com/pranitaghatol/Travel_Yari",
     },
     {
       title: "React Developer Portfolio",
@@ -46,8 +46,8 @@ const Projects = () => {
       numberColor: "group-hover:text-emerald-600",
       accentColor: "group-hover:text-emerald-700",
       buttonColor: "#059669",
-      demoLink: "https://your-portfolio-link.com",
-      githubLink: "#",
+      demoLink: "https://pranitaghatol.github.io/Pranita-Portfolio/",
+      githubLink: "https://github.com/pranitaghatol/Pranita-Portfolio",
     },
   ];
 
